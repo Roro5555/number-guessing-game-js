@@ -1,13 +1,26 @@
-# Number Guessing Game (Node.js)
+# Number Guessing Game
 
-A terminal game where you guess a number between 1 and 100.
+A terminal game written in Node.js. The computer picks a number and you guess it, with "too low" / "too high" hints. No dependencies, just Node.js 18 or newer.
 
-## Usage
+## Play
 
+```bash
+node game.js        # guess a number from 1 to 100
+node game.js 500    # or pick your own upper limit
 ```
-node game.js
+
+## Run the tests
+
+```bash
+npm test
 ```
+
+## Files
+
+- `game.js` - the game
+- `test/game.test.js` - tests (Node's built-in test runner)
+- `package.json` - scripts and metadata
 
 ## License
 
-Free to use and modify.
+MIT, see [LICENSE](LICENSE).
